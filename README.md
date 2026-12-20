@@ -21,7 +21,7 @@ cd minimax-codex-kit
 python3 install.py
 ```
 
-装完重启 Codex App，模型菜单里就能看到 MiniMax 相关模型。日常保持 MiniMax Code 开着即可；卸载用 `python3 uninstall.py`。
+装完重启 Codex App，模型菜单里就能看到 MiniMax 相关模型。后台代理会自动续期登录：MiniMax Code 打开时走它的官方登录租约，没打开时自动刷新并写回登录文件，遇到 401 自动换票重试一次，开机后无需手动重置。卸载用 `python3 uninstall.py`。
 
 ### WorkBuddy
 
@@ -31,11 +31,11 @@ cd workbuddy-codex-kit
 python3 install.py
 ```
 
-装完重启 Codex App，模型菜单里就能看到 21 个 `workbuddy-*` 模型，并在 Codex 里多出 `workbuddy` 工具。WorkBuddy 只需安装并登录过一次，平时不用一直开着 WorkBuddy App；后台服务会无窗口自动运行。卸载用 `python3 uninstall.py`。
+装完重启 Codex App，模型菜单里就能看到 21 个 `workbuddy-*` 模型，并在 Codex 里多出 `workbuddy` 工具。WorkBuddy 只需安装并登录过一次，平时不用一直开着 WorkBuddy App；后台无窗口服务会自动检测登录、备份有效登录状态，意外掉线时自动回滚最近一次有效登录并重启。卸载用 `python3 uninstall.py`。
 
 ## 文件校验（SHA-256）
 
 ```text
-8415cf25ed579caa3328729cf6d5b2ca57bffb33a8d50242f677767160290518  minimax-codex-kit.zip
-bd9ed054f34d28f6f5b0ce96e37b5425fc06b8078a17c154317c6bf22ef64d2c  workbuddy-codex-kit.zip
+55a14eae3f7254b944d088b797162844578c654cd0b1ad1876c336f2d58d9da9  minimax-codex-kit.zip
+05b51d3fdf6106d2cc92b4bca10a78270c4cad91b1307cf3ffac38c61b33e0d4  workbuddy-codex-kit.zip
 ```
