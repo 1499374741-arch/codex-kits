@@ -37,5 +37,5 @@ python3 install.py
 
 ```text
 55a14eae3f7254b944d088b797162844578c654cd0b1ad1876c336f2d58d9da9  minimax-codex-kit.zip
-05b51d3fdf6106d2cc92b4bca10a78270c4cad91b1307cf3ffac38c61b33e0d4  workbuddy-codex-kit.zip
+acadd909dc12d45f0a2d10f5a11fe51cf5cf39a1eb05dffbe750be918aea84d6  workbuddy-codex-kit.zip
 ```
